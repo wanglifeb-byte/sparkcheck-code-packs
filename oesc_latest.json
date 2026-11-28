@@ -1,0 +1,36 @@
+{
+  "edition": "OESC 2024",
+  "cecBasis": "CEC CSA C22.1:24 (29th Ed.)",
+  "packVersion": "2024.1",
+  "effectiveDate": "2025-05-01",
+  "changelogZh": "官方基线 OESC 2024 / CEC 2024 规范包：含 Table 2/4 载流量、Table 16 跨接、Rule 8-200 住宅负荷、Rule 26-252 300% 变压器保护与 Section 28 电机表（已废除旧版 Table 39）。未来安省发布 OESC 2027 或 ESA 公报修正时，直接修改本文件并递增 packVersion 即可热更新全队手机。",
+  "changelogEn": "Official OESC 2024 / CEC 2024 baseline pack: Table 2/4 ampacity, Table 16 bonding, Rule 8-200 residential demand, Rule 26-252 300% transformer OCP, and Section 28 motor tables (Table 39 removed). Edit this file and bump packVersion when OESC 2027 or ESA Bulletins are released.",
+  "ampacityOverrides": {},
+  "table16Overrides": {},
+  "residentialRules": {
+    "baseAreaSqM": 90.0,
+    "baseWatts": 5000.0,
+    "extraBlockSqM": 90.0,
+    "extraBlockWatts": 1000.0,
+    "minFloorLargeSqM": 80.0,
+    "minFloorLargeWatts": 24000.0,
+    "minFloorSmallWatts": 14400.0,
+    "rangeBaseWatts": 6000.0,
+    "rangeThresholdWatts": 12000.0,
+    "rangeExcessFactor": 0.4,
+    "heatThermostatThresholdWatts": 10000.0,
+    "heatThermostatExcessFactor": 0.75,
+    "otherWithRangeFactor": 0.25,
+    "otherWithoutRangeThresholdWatts": 6000.0
+  },
+  "transformerRules": {
+    "primaryWithSecondaryCapMultiplier": 3.0,
+    "primaryOnlyGe9AMultiplier": 1.25,
+    "primaryOnly2To9AMultiplier": 1.67,
+    "primaryOnlyLt2AMultiplier": 3.0,
+    "secondaryGe9AMultiplier": 1.25,
+    "secondaryLt9AMultiplier": 1.67,
+    "conductorMinMultiplier": 1.25
+  },
+  "clauseOverrides": {}
+}
